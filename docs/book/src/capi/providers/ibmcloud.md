@@ -35,7 +35,8 @@ In addition to the configuration found in `images/capi/packer/config`, the `powe
 | File | Description |
 |------|-------------|
 | `centos-8.json` | The settings for the CentOS 8 image |
-| `centos-9.json` | The settings for the CentOS 8 image |
+| `centos-9.json` | The settings for the CentOS 9 image |
+| `centos-10.json` | The settings for the CentOS 10 image |
 
 #### Common PowerVS options
 
